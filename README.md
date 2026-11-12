@@ -15,3 +15,5 @@ Planning
 - Input text for my name and age
 - A button that generates the numbers
 - Conditional statements 
+
+I will complete it 
